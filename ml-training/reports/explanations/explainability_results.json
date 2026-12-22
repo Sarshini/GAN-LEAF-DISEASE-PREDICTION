@@ -1,0 +1,79 @@
+{
+  "method": "occlusion_sensitivity",
+  "num_images": 6,
+  "results": [
+    {
+      "image": "ml-training\\datasets\\Apple\\processed\\test\\scab\\Train_1010.jpg",
+      "method": "occlusion_sensitivity",
+      "predicted": "scab",
+      "probabilities": [
+        0.45,
+        0.11,
+        0.44
+      ],
+      "figure": "ml-training\\reports\\explanations\\explanation_Train_1010.png",
+      "overlay": "ml-training\\reports\\explanations\\overlays\\Train_1010.png"
+    },
+    {
+      "image": "ml-training\\datasets\\Apple\\processed\\test\\scab\\Train_1062.jpg",
+      "method": "occlusion_sensitivity",
+      "predicted": "scab",
+      "probabilities": [
+        0.5,
+        0.36,
+        0.14
+      ],
+      "figure": "ml-training\\reports\\explanations\\explanation_Train_1062.png",
+      "overlay": "ml-training\\reports\\explanations\\overlays\\Train_1062.png"
+    },
+    {
+      "image": "ml-training\\datasets\\Apple\\processed\\test\\rust\\Train_1022.jpg",
+      "method": "occlusion_sensitivity",
+      "predicted": "rust",
+      "probabilities": [
+        0.36241790206648694,
+        0.5588041329739444,
+        0.07877796495956874
+      ],
+      "figure": "ml-training\\reports\\explanations\\explanation_Train_1022.png",
+      "overlay": "ml-training\\reports\\explanations\\overlays\\Train_1022.png"
+    },
+    {
+      "image": "ml-training\\datasets\\Apple\\processed\\test\\rust\\Train_1064.jpg",
+      "method": "occlusion_sensitivity",
+      "predicted": "rust",
+      "probabilities": [
+        0.32128571428571434,
+        0.5955142857142858,
+        0.08319999999999998
+      ],
+      "figure": "ml-training\\reports\\explanations\\explanation_Train_1064.png",
+      "overlay": "ml-training\\reports\\explanations\\overlays\\Train_1064.png"
+    },
+    {
+      "image": "ml-training\\datasets\\Apple\\processed\\test\\healthy\\Train_1005.jpg",
+      "method": "occlusion_sensitivity",
+      "predicted": "healthy",
+      "probabilities": [
+        0.14,
+        0.27,
+        0.59
+      ],
+      "figure": "ml-training\\reports\\explanations\\explanation_Train_1005.png",
+      "overlay": "ml-training\\reports\\explanations\\overlays\\Train_1005.png"
+    },
+    {
+      "image": "ml-training\\datasets\\Apple\\processed\\test\\healthy\\Train_1020.jpg",
+      "method": "occlusion_sensitivity",
+      "predicted": "healthy",
+      "probabilities": [
+        0.26,
+        0.23,
+        0.51
+      ],
+      "figure": "ml-training\\reports\\explanations\\explanation_Train_1020.png",
+      "overlay": "ml-training\\reports\\explanations\\overlays\\Train_1020.png"
+    }
+  ],
+  "note": "Occlusion sensitivity is a model-agnostic explanation, not a true Grad-CAM heatmap."
+}

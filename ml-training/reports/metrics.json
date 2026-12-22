@@ -1,0 +1,14 @@
+{
+  "test_accuracy": 0.6183206106870229,
+  "validation_accuracy": 0.6085271317829457,
+  "num_classes": 3,
+  "class_names": [
+    "scab",
+    "rust",
+    "healthy"
+  ],
+  "num_train_samples": 1210,
+  "num_val_samples": 258,
+  "num_test_samples": 262,
+  "feature_dim": 68
+}

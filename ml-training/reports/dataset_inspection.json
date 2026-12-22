@@ -1,0 +1,35 @@
+{
+  "source": "Kaggle Apple Leaf Disease Dataset (nirmalsankalana/apple-leaf-disease-dataset)",
+  "total_images": 3460,
+  "classes": {
+    "scab": {
+      "total_files": 1184,
+      "valid_images": 1184,
+      "corrupted_images": 0
+    },
+    "rust": {
+      "total_files": 1244,
+      "valid_images": 1244,
+      "corrupted_images": 0
+    },
+    "healthy": {
+      "total_files": 1032,
+      "valid_images": 1032,
+      "corrupted_images": 0
+    }
+  },
+  "corrupted_images": [],
+  "image_formats": [
+    "JPEG"
+  ],
+  "image_dimensions": [
+    [
+      1365,
+      2048
+    ],
+    [
+      2048,
+      1365
+    ]
+  ]
+}

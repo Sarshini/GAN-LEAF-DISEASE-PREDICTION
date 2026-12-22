@@ -1,0 +1,18 @@
+{
+  "original_images": 1210,
+  "augmented_images": 2420,
+  "per_class": {
+    "scab": {
+      "original": 414,
+      "augmented": 828
+    },
+    "rust": {
+      "original": 435,
+      "augmented": 870
+    },
+    "healthy": {
+      "original": 361,
+      "augmented": 722
+    }
+  }
+}

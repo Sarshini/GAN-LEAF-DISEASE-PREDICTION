@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        scab       0.61      0.60      0.61        90
+        rust       0.61      0.72      0.66        94
+     healthy       0.63      0.51      0.57        78
+
+    accuracy                           0.62       262
+   macro avg       0.62      0.61      0.61       262
+weighted avg       0.62      0.62      0.62       262
